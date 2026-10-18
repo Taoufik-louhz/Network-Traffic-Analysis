@@ -14,6 +14,21 @@ The project combines exploratory data analysis, data preprocessing, statistical 
 - Normal traffic: 56,000 records
 - Attack traffic: 119,341 records
 
+### Dataset Source
+
+The dataset is publicly available from the official University of New South Wales (UNSW) website:
+
+https://research.unsw.edu.au/projects/unsw-nb15-dataset
+
+This project uses the `UNSW_NB15_training-set.csv` file containing 175,341 network traffic records.
+
+The dataset is not included in this GitHub repository due to its size.
+
+To reproduce the project, download the training dataset and place it in the `data/` directory with the filename `UNSW_NB15_training-set.csv`.
+
+Dataset reference:
+Moustafa, N., & Slay, J. (2015). UNSW-NB15: A comprehensive data set for network intrusion detection systems. MilCIS, IEEE.
+
 ## Project Objectives
 
 1. Explore normal and malicious network traffic.
